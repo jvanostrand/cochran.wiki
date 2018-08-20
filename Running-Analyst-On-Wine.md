@@ -35,10 +35,11 @@ First let's create a directory to store the source code:
 
 Now let's download the source:
 
-    git pull https://github.com/brentr/wineftd2xx.git
+    git clone https://github.com/brentr/wineftd2xx.git
 
 And now compile it:
 
+    cd wineftd2xx
     make
 
 And install it:
