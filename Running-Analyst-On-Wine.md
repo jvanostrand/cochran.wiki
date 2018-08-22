@@ -21,10 +21,14 @@ The steps to install and run Analyst on Linux involve:
 Wine (originally an acronym for "Wine Is Not an Emulator") is a compatibility layer capable of running Windows applications on several POSIX-compliant operating systems, such as Linux, macOS, & BSD. Instead of simulating internal Windows logic like a virtual machine or emulator, Wine translates Windows API calls into POSIX calls on-the-fly, eliminating the performance and memory penalties of other methods and allowing you to cleanly integrate Windows applications into your desktop.
 With Wine you can run a long list of Windows programs directly on Linux without the need of a resource hungry virtual machine or emulator.
 On Fedoraa 22 Wine can be installed using the “dnf” command, this requires a Internet connection. There are several Wine packages that need to be installed but on Fedora 22 these can all be installed using this command:
-sudo dnf install wine wine-devel
+
+    sudo dnf install wine wine-devel
+
 ## Installing Development Tools
 We will be using these development tools in the next step when we compile the FTDI USB-to-Serial library for Wine. These tools include compilers and libraries as well as build tools.
-sudo dnf group install “C Development Tools and Libraries”
+
+    sudo dnf group install “C Development Tools and Libraries”
+
 ## Downloading, Compiling and Instlalling winftd2xx
 The Cochran USB download cable is based on an FTDI USB to Serial chipset. We need to install a Wine driver DLL that will allow Wine to use the Linux FTDI driver. Without this in place Analyst won't be able to find the dive computer.
 First let's create a directory to store the source code:
